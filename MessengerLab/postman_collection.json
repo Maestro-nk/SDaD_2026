@@ -1,0 +1,54 @@
+{
+  "info": {
+    "name": "SDaD Lab2 API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Створити Користувача",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Maestro\"\n}"
+        },
+        "url": {
+          "raw": "https://localhost:7111/api/messages/users",
+          "protocol": "https",
+          "host": [ "localhost" ],
+          "port": "7111",
+          "path": [ "api", "messages", "users" ]
+        }
+      }
+    },
+    {
+      "name": "Відправити Повідомлення",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"conversationId\": \"11111111-1111-1111-1111-111111111111\",\n  \"senderId\": \"ВСТАВ_ID_З_ПЕРШОГО_ЗАПИТУ\",\n  \"text\": \"Привіт, лабораторна готова!\"\n}"
+        },
+        "url": {
+          "raw": "https://localhost:7111/api/messages",
+          "protocol": "https",
+          "host": [ "localhost" ],
+          "port": "7111",
+          "path": [ "api", "messages" ]
+        }
+      }
+    }
+  ]
+}
